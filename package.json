@@ -1,0 +1,10 @@
+{
+  "name": "stack-replay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node src/cli.js capture replays/latest.json",
+    "test": "node --test scripts/test.js"
+  }
+}
